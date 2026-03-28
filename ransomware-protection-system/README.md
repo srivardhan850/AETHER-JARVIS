@@ -46,10 +46,12 @@ ransomware-protection-system/
 ## Installation
 
 1. Clone the repository:
-   ```
-   git clone https://github.com/srivardhan850/lost-phone-tracer.git
+   
+```
+   git clone https://github.com/srivardhan850/ransomware-protection-system.git
    cd ransomware-protection-system
-   ```
+   
+```
 
 2. Install dependencies (if requirements.txt available):
    ```

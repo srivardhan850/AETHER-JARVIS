@@ -1,0 +1,4 @@
+AI_NAME = "Sri"
+VERSION = "2.0"
+WAKE_WORD = "sri"
+LOCAL_NET_MASK = "/24"
